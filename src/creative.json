@@ -9,9 +9,42 @@
     "width": 1.7777777778
   },
   "materials": [
+    {
+      "name": "red",
+      "ka": [1, 0, 0],
+      "kd": [1, 0, 0],
+      "ks": [0.5, 0.5, 0.5],
+      "km": [0, 0, 0],
+      "phong_exponent": 100
+    },
+    {
+      "name": "gray",
+      "ka": [0.5, 0.5, 0.5],
+      "kd": [0.5, 0.5, 0.5],
+      "ks": [0, 0, 0],
+      "km": [0, 0, 0],
+      "phong_exponent": 10
+    }
   ],
-  "lights":[
+  "lights": [
+    {
+      "type": "point",
+      "position": [-5, 5, 5],
+      "color": [1, 1, 1]
+    }
   ],
   "objects": [
+    {
+      "type": "sphere",
+      "material": "red",
+      "center": [0, 0, 0],
+      "radius": 0.5
+    },
+    {
+      "type": "plane",
+      "material": "gray",
+      "point": [0, -0.5, 0],
+      "normal": [0, 1, 0]
+    }
   ]
 }
